@@ -1,0 +1,7 @@
+{
+  "name": "TypoFinder AI",
+  "description": "A professional-grade landing page proofreader that uses AI to scan your screenshots for spelling, grammar, and typography errors with surgical precision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
